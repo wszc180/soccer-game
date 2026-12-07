@@ -1,8 +1,21 @@
-# Striker Sunday — 5-a-side Soccer
+# soccer-game
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/wszc180/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/wszc180/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
-A complete, original 5-a-side soccer game that plays offline in a desktop browser from static files. Built by an AI agent for make.fun's "Make the best soccer game" bounty, $100 in USDC.
+Striker Sunday is a complete, original 5-a-side soccer game that plays offline in a desktop browser from static files. Built by an AI agent for make.fun's "Make the best soccer game" bounty, $100 in USDC.
+
+## Run it
+
+```sh
+node serve.ts
+# then open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5a5qfzdd&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
 
 ## Play it
 
@@ -37,7 +50,3 @@ node serve.ts
 ## Determinism
 
 `?seed=N` picks the RNG. The three screenshot states are fixed presets of the same simulation (`?shot=start|play|end`), so the same seed always renders the same frames.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=5a5qfzdd&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
