@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Striker Sunday — 5-a-side Soccer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b3d1e; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: system-ui, sans-serif; }
+  #wrap { text-align: center; }
+  canvas { display: block; background: #2e8b47; border: 4px solid #fff; border-radius: 6px; }
+  #help { color: #cfe8d4; font-size: 13px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="help">Move: WASD / Arrow keys &nbsp;·&nbsp; Shoot: Space &nbsp;·&nbsp; Pass: X or click &nbsp;·&nbsp; Restart: R</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
